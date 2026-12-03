@@ -113,3 +113,16 @@ PROJECTS:
       Stack: Python, Flet, ONNX Runtime, Hugging Face Transformers, pymorphy3, NumPy, GitHub Actions.<br><br>
     image: "config/assets/projects/aitrace.jpg"
     url: "https://www.rustore.ru/catalog/app/com.flet.aitrace"
+  - title: "OnePercent: 1% a Day"
+    category: ["Android"]
+    description: |
+      <br>An offline Android app for strength training and daily habits, from pull-ups and pistol squats to
+      reading, language practice and meditation. It builds a gentle five-set ladder from the user's current
+      one-set maximum (for example 10 + 7 + 5 + 5 + 3) and raises just one set after each successful workout,
+      so progress stays steady. Workouts use automatic timers for timed exercises, per-set rest and circuits
+      such as Tabata; missed schedule slots become a visible debt that the next workouts pay off. Everything
+      stays on the phone: no account, no tracking. The interface is in Russian and English.<br><br>
+      Available on: RuStore (Android)<br>
+      Stack: Python, Flet, flutter_local_notifications, GitHub Actions.<br><br>
+    image: "config/assets/projects/onepercent.png"
+    url: ""
