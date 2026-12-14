@@ -125,4 +125,4 @@ PROJECTS:
       Available on: RuStore (Android)<br>
       Stack: Python, Flet, flutter_local_notifications, GitHub Actions.<br><br>
     image: "config/assets/projects/onepercent.png"
-    url: ""
+    url: "https://www.rustore.ru/catalog/app/com.onepercb.onepercent"
